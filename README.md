@@ -1,19 +1,30 @@
-# Aether
+<div align="center">
 
-Downloads for **Aether**, the IPTV and media server player. The source code is private; this repository only hosts the builds.
+# Onda Downloads
 
-## Android TV, Fire TV and Android (beta)
+Official beta downloads for **Onda** — the native IPTV and media server player for Apple platforms, Android, and Google TV.
 
-**[Download the latest APK](https://github.com/RobertAidenSchofield/Aether-Releases/releases/latest/download/Aether-Android.apk)** · [all releases](https://github.com/RobertAidenSchofield/Aether-Releases/releases)
-
-- Android 9 or later on ARM (Android TV boxes, Fire TV, onn, Nvidia Shield, Chromecast with Google TV, most phones).
-- On a TV, open the link with a browser or the **Downloader** app, then allow installing from that app when asked.
-- Each release lists the APK's SHA-256, so you can check the download.
-
-## iPhone, iPad, Mac and Apple TV
-
-Join the **[TestFlight beta](https://testflight.apple.com/join/bmAGafTY)**.
+</div>
 
 ---
 
-Aether is a player and includes **no channels, streams or content**. Add only sources you're entitled to watch.
+## iPhone, iPad, Mac & Apple TV
+
+Join the **[Onda TestFlight Beta](https://testflight.apple.com/join/bmAGafTY)**.
+
+---
+
+## Android TV, Google TV, Fire TV & Android
+
+Onda for Android has moved to [**Onda-Android**](https://github.com/RobertAidenSchofield/Onda-Android) (powered by Onda Engine, Live TV + EPG Guide, Multi-View, Match Scores, and automatic in-app updates):
+
+- **[Download the Latest Onda Android APK](https://github.com/RobertAidenSchofield/Onda-Android/releases/tag/android)**
+  - `app-arm64-v8a-release.apk` — Modern Android phones, tablets, Nvidia Shield, and 64-bit Google TV / Android TV devices
+  - `app-armeabi-v7a-release.apk` — 32-bit Android TV sticks (Chromecast with Google TV, Fire TV Stick)
+  - `app-x86_64-release.apk` — Emulators and x86_64 Chromebooks
+
+Legacy Android beta builds remain archived under [Releases](https://github.com/RobertAidenSchofield/Aether-Releases/releases).
+
+---
+
+> **Note:** Onda is a media player only and includes **no channels, streams, or content**. Add only sources you are entitled to watch.
