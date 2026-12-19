@@ -23,7 +23,7 @@ Onda for Android has moved to [**Onda-Android**](https://github.com/RobertAidenS
   - `app-armeabi-v7a-release.apk` — 32-bit Android TV sticks (Chromecast with Google TV, Fire TV Stick)
   - `app-x86_64-release.apk` — Emulators and x86_64 Chromebooks
 
-Legacy Android beta builds remain archived under [Releases](https://github.com/RobertAidenSchofield/Aether-Releases/releases).
+Legacy Android beta builds remain archived under [Releases](https://github.com/RobertAidenSchofield/Onda-Releases/releases).
 
 ---
 
